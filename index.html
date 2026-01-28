@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskOrbit | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TaskOrbit</div>
+        <ul>
+            <li><a href="index.html" class="active">Dashboard</a></li>
+            <li><a href="tasks.html">My Tasks</a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h1>Welcome back, <span id="user-display">Explorer</span></h1>
+        <div class="stats-container">
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="total-count">0</p>
+            </div>
+            <div class="card">
+                <h3>Current Date</h3>
+                <p id="date-display">--</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="utils.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

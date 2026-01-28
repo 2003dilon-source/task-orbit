@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TaskOrbit | Tasks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">TaskOrbit</div>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="tasks.html" class="active">My Tasks</a></li>
+            <li><a href="settings.html">Settings</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <h2>Add New Task</h2>
+        <form id="task-form">
+            <input type="text" id="task-input" placeholder="What needs to be done?" required>
+            <button type="submit">Add Task</button>
+        </form>
+
+        <ul id="task-list">
+            </ul>
+        <button id="clear-tasks" class="danger">Clear All</button>
+    </main>
+
+    <script src="utils.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

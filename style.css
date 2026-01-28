@@ -1,0 +1,23 @@
+:root {
+    --primary: #4f46e5;
+    --bg: #f8fafc;
+    --text: #1e293b;
+    --danger: #ef4444;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); margin: 0; }
+
+nav { background: white; display: flex; justify-content: space-between; padding: 1rem 5%; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+nav ul { display: flex; list-style: none; gap: 20px; }
+nav a { text-decoration: none; color: #64748b; font-weight: 500; }
+nav a.active { color: var(--primary); border-bottom: 2px solid var(--primary); }
+
+.container { max-width: 800px; margin: 2rem auto; padding: 0 20px; }
+.card { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); margin-top: 1rem; }
+
+input { padding: 10px; border: 1px solid #cbd5e1; border-radius: 4px; width: 70%; }
+button { padding: 10px 20px; background: var(--primary); color: white; border: none; border-radius: 4px; cursor: pointer; }
+button.danger { background: var(--danger); margin-top: 20px; }
+
+#task-list { margin-top: 2rem; padding: 0; }
+.task-item { background: white; padding: 10px; margin-bottom: 5px; border-left: 4px solid var(--primary); display: flex; justify-content: space-between; }
